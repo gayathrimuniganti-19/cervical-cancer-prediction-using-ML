@@ -1,8 +1,43 @@
-# cervical-cancer-prediction-using-ML
-Cervical Cancer Prediction Using Machine Learning applies algorithms like Decision Trees, Logistic Regression, Random Forest, KNN, and SVM to analyze patient data and predict cancer risk. It supports early detection, reduces manual errors, and provides scalable healthcare decision support.
-This project addresses the critical challenge of early detection of cervical cancer, a leading cause of mortality among women due to late diagnosis and limited screening.
-To solve this, I applied Machine Learning algorithms such as Decision Trees, Logistic Regression, Random Forest, KNN, and SVM to analyze patient demographic and clinical data for risk prediction.
-The results demonstrated improved accuracy and efficiency in early cancer prediction, reducing dependency on manual screening.
-**Consequences** include increased awareness, timely medical intervention, and enhanced decision support for healthcare providers.
-**Pros:** automated screening, reduced human error, scalability, and faster analysis. 
-**Improvements:** integrating deep learning models, adding real-time cloud deployment, and expanding datasets for higher reliability and global adaptability.
+# Cervical Cancer Prediction
+
+## Description
+
+This project aims to develop a machine learning model for predicting the likelihood of cervical cancer based on various demographic and medical factors. The model is trained on a dataset containing information such as age, number of sexual partners, medical history, and diagnostic tests results.
+
+## Dataset
+
+The dataset used for training the model includes the following columns:
+
+1. Age
+2. Number of sexual partners
+3. First sexual intercourse
+4. Number of pregnancies
+5. Smoking history
+6. Hormonal contraceptives usage
+7. Intrauterine device (IUD) usage
+8. History of sexually transmitted diseases (STDs)
+
+## Project Components
+
+1. Data Preprocessing: Cleaning the dataset, handling missing values, and encoding categorical variables.
+2. Exploratory Data Analysis (EDA): Analyzing the distribution of features, identifying correlations, and visualizing patterns in the data.
+3. Model Development: Training machine learning models (such as RandomForestClassifier, AdaBoostClassifier) to predict the likelihood of cervical cancer based on input features.
+4. Model Evaluation: Assessing the performance of the trained models using metrics like accuracy, precision, recall, and F1-score.
+5. Deployment: Integrating the trained model into a FastAPI endpoint to enable real-time predictions.
+
+## Setup Instructions
+
+1. Clone the repository to your local machine (ask for Dataset via <daudnamayala@gmail.com>).
+2. Install the required dependencies using pip or conda.
+3. Run the data preprocessing script to clean and prepare the dataset.
+4. Execute the model training script to train the predictive models.
+5. Deploy the trained model using the provided FastAPI endpoint.
+
+## Usage
+
+Use the FastAPI endpoint to make predictions by sending input data in JSON format.
+Test the endpoint using tools like Postman or by sending HTTP requests programmatically.
+
+## Contributors
+
+1. Daud Namayala
